@@ -241,3 +241,6 @@ npm --prefix frontend run build
 - There is no admin interface or admin API in the implemented routes.
 - The project documentation describes local development commands; it does not
   claim a deployment target or deployed environment.
+
+ScreenShorts:-
+  https://drive.google.com/drive/folders/1TLZ1KcyaoJ8UQAMkhGyjJiFyUF9QjM0w
